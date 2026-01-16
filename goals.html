@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" id="theme-toggle">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P33 Lab13</title>
+    <link rel="stylesheet" href="goalsStyle.css" />
+    <link rel = "icon" href = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjUHF59tudrt-amhRQ2opGPuHzBFQ11Epirw&s">
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+
+<body>  
+    <div class="container">
+        <nav>
+            <div class="overview">
+                <a href="index.html">Overview</a>
+            </div>
+            <div class="goals">
+                <a href="goals.html" class="active">Goals</a>
+            </div>
+        </nav>
+
+        <hr />
+
+        <div class="inputs">
+          <div class="income">
+          <h2>Income:</h2>
+          <form>
+            <span class="moneySign">$</span
+            ><input id="incomeInput" type="number" placeholder="123.45" />
+          </form>
+        </div>
+
+        <div class="expenses">
+          <h2>Expenses:</h2>
+          <form>
+            <span class="moneySign">$</span
+            ><input id="expensesInput" type="number" placeholder="12.34" />
+          </form>
+        </div>
+            <div class="goalName">
+                <h2>Goal:</h2>
+                <form>
+                    <input id="goalNameInput" type="text" placeholder="Car"/>
+                </form>
+            </div>
+
+            <div class="goalCost">
+                <h2>Goal Cost:</h2>
+                <form>
+                    <span class="moneySign">$</span><input id="goalCostInput" type="number" placeholder="2000" />
+                </form>
+            </div>
+
+            <div class="goalTime">
+                <h2>Goal Time:</h2>
+                <form>
+                    <input id="goalTimeInput" type="number" placeholder="12"/><span class="moneySign">mo.</span>
+                </form>
+            </div>
+
+            <button class="addNewGoal">Add</button>
+        </div>
+
+        <div class="graph">
+            <div class="graphArea">
+                <!---PLACE GRAPH HERE--->
+                <div id="goalDiv" style="width: 300px; height: 200px"></div>
+            </div>
+            <div class="goalCards">
+                <!-- Goal cards will be dynamically inserted here -->
+                
+            </div>
+        </div>
+  
+    </div>
+    <script src="goalsScript.js"></script>
+</body>
+
+</html>
+</html>
+   </div>
